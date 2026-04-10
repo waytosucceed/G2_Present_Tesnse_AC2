@@ -1,0 +1,200 @@
+[
+
+  {
+    "questionNo": "Q1",
+    "question": "Read the line: “Liam looks out of the window and sees green trees.” What is Liam doing?",
+    "options": [
+      "Sleeping in the car",
+      "Looking outside and watching the trees",
+      "Playing a game"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Read the line: “The sun shines in the sky.” What does this tell us?",
+    "options": [
+      "It is nighttime",
+      "The sun is hidden",
+      "It is bright and sunny"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Read the line: “They stop at a park to take a break.” Why do they stop?",
+    "options": [
+      "To sleep",
+      "To take a rest",
+      "To go home"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Read the line: “Liam runs on the grass and plays with his ball.” What is Liam doing?",
+    "options": [
+      "Running and playing",
+      "Sitting quietly",
+      "Reading a book"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Read the line: “His parents sit on a bench and eat sandwiches.” What are the parents doing?",
+    "options": [
+      "Cooking food",
+      "Eating sandwiches",
+      "Driving the car"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>Liam ___ his bright red car.",
+    "options": [
+      "love",
+      "loves",
+      "loving"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>They ___ on a long road trip.",
+    "options": [
+      "go",
+      "goes",
+      "going"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>The sun ___ brightly in the sky.",
+    "options": [
+      "shine",
+      "shines",
+      "shining"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>Soft music ___ on the radio.",
+    "options": [
+      "play",
+      "playing",
+      "plays"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>Liam ___ out of the window.",
+    "options": [
+      "look",
+      "looks",
+      "looking"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>He ___ green trees and big mountains.",
+    "options": [
+      "sees",
+      "see",
+      "seeing"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>The family ___ at a park.",
+    "options": [
+      "stop",
+      "stops",
+      "stopping"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>His parents ___ on a wooden bench.",
+    "options": [
+      "sit",
+      "sits",
+      "sitting"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>They ___ yummy sandwiches.",
+    "options": [
+      "eat",
+      "eats",
+      "eating"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>A little bird ___ near the table.",
+    "options": [
+      "hop",
+      "hopping",
+      "hops"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16",
+    "question": "\"They eats snacks\" is a correct simple present tense sentence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "In the simple present, we add -s when there is only one person.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "\"The sun shine\" is correct.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "\"Liam was running\" is in the simple present tense.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "\"I play with my ball\" is a simple present tense sentence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  }
+
+
+]
